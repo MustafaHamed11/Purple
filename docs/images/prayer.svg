@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+<rect width="900" height="1100" fill="#14082c"/>
+<rect x="40" y="40" width="820" height="1020" rx="36" fill="#26104a" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="3"/>
+<text x="90" y="130" font-family="Segoe UI,Arial" font-size="54" font-weight="700" fill="#f3efff">Prayer times</text>
+<text x="810" y="130" font-family="Segoe UI,Arial" font-size="34" fill="#a78bfa" text-anchor="end">Az Zulfi</text>
+<g font-family="Segoe UI,Arial" font-size="42">
+<text x="110" y="270" fill="#c4b5fd">Fajr</text><text x="470" y="270" fill="#a78bfa" text-anchor="middle">الفجر</text><text x="790" y="270" fill="#f3efff" text-anchor="end">05:35</text>
+<text x="110" y="398" fill="#c4b5fd">Sunrise</text><text x="470" y="398" fill="#a78bfa" text-anchor="middle">الشروق</text><text x="790" y="398" fill="#f3efff" text-anchor="end">06:56</text>
+<text x="110" y="526" fill="#c4b5fd">Dhuhr</text><text x="470" y="526" fill="#a78bfa" text-anchor="middle">الظهر</text><text x="790" y="526" fill="#f3efff" text-anchor="end">11:59</text>
+<text x="110" y="654" fill="#c4b5fd">Asr</text><text x="470" y="654" fill="#a78bfa" text-anchor="middle">العصر</text><text x="790" y="654" fill="#f3efff" text-anchor="end">15:01</text>
+<rect x="70" y="714" width="760" height="116" rx="24" fill="#8b5cf6" opacity="0.35"/>
+<text x="110" y="790" font-weight="700" fill="#f3efff">Maghrib</text><text x="470" y="790" fill="#a78bfa" text-anchor="middle">المغرب</text><text x="790" y="790" font-weight="700" fill="#a78bfa" text-anchor="end">17:15</text>
+<text x="110" y="918" fill="#c4b5fd">Isha</text><text x="470" y="918" fill="#a78bfa" text-anchor="middle">العشاء</text><text x="790" y="918" fill="#f3efff" text-anchor="end">18:45</text>
+</g>
+<text x="450" y="1010" font-family="Segoe UI,Arial" font-size="32" font-weight="700" fill="#a78bfa" text-anchor="middle">Maghrib in -1:23 · automatic location</text>
+</svg>

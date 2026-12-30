@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/banner.svg" width="100%" alt="Purple: floating purple islands with clock, prayer times, apps and system meters"></p>
+
 <h1 align="center">Purple</h1>
 
 <p align="center"><b>A floating glass shell for Windows 11 — deep purple, widgets on screen, prayer times by location.</b></p>
@@ -59,6 +61,8 @@ and takes no keys. `purple.exe --restore` brings the Windows taskbar back at any
 Needs Windows 11, x64 or ARM64.
 
 ## Prayer times
+
+<p align="center"><img src="docs/images/prayer.svg" width="420" alt="Prayer times panel: all six times in English and Arabic, next prayer highlighted"></p>
 
 The prayer island asks Windows where the computer is (allow location access for desktop apps
 the first time) and calculates Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for that place —
