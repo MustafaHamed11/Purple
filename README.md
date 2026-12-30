@@ -79,10 +79,3 @@ cargo test --workspace
 Rust stable, Windows 11. The result is a single `purple.exe` with no Visual C++ runtime
 dependency.
 
-## Credits and licence
-
-Purple is built on [Smooth](https://github.com/fursonek/smooth) by fursonek and its
-contributors, rebranded and rethemed with a new interface and the prayer-times widget.
-Thank you to everyone who built the original.
-
-Licensed under the [GNU General Public License v3.0](LICENSE), like the project it is based on.
